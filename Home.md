@@ -1,4 +1,4 @@
-### Directory
+### Wiki Directory
 
 * Getting Started
 * Commands and Permissions
