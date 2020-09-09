@@ -23,7 +23,7 @@
 
 ### Developers
 
-- [Compiling Instructions](https://github.com/Kas-tle/Powder/wiki)
+- [Compiling Instructions](https://github.com/Kas-tle/Powder/wiki/Compiling-Instructions)
 
 ### Other
 
