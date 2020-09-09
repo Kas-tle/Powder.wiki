@@ -1,8 +1,6 @@
 ***
 * `/powder <Powder>` - Use a Powder (`powder.powder.Powder`)
 ***
-* `/powder cancel <Powder>` - Cancel a Powder (`powder.cancel`)
-***
 * `/powder active` - List or cancel active Powders (`powder.command`)
 ***
 * `/powder arrow <hit|removehit|removetrail> [Powder]` - Creates a trailing Powder or plays a Powder on damage (`powder.arrow`)
