@@ -1,7 +1,7 @@
 ## Contents
 
 - [Home](https://github.com/Kas-tle/Powder/wiki)
-- [About](https://github.com/Kas-tle/Powder/wiki)
+- [About](https://github.com/Kas-tle/Powder/wiki/About)
 
 ### Setup
 
