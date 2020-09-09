@@ -6,7 +6,7 @@
 ### Setup
 
 - [Commands and Permissions](https://github.com/Kas-tle/Powder/wiki/Commands-and-Permissions)
-- [Configuration](https://github.com/Kas-tle/Powder/wiki)
+- [Configuration](https://github.com/Kas-tle/Powder/wiki/Configuration)
 - [Creating Custom Powders](https://github.com/Kas-tle/Powder/wiki)
 
 ### Features
@@ -27,4 +27,4 @@
 
 ### Other
 
-- [License](https://github.com/Kas-tle/Powder/wiki)
+- [License](https://github.com/Kas-tle/Powder/wiki/License)
